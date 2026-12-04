@@ -119,3 +119,5 @@ grant insert on public.contact_messages to anon, authenticated;
 grant all on all tables in schema public to service_role;
 grant execute on function public.update_my_profile(text, text) to authenticated;
 grant execute on function public.consume_credit(text, int) to authenticated;
+
+-- NOTE: profile storage moved to its own table. Run supabase/ss_profiles.sql after this file.
